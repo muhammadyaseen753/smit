@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+.btn {
+    background-color: #013603;
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    font-family: poppins;
+    font-weight: bold;
+    cursor: pointer;
+    transition:0.3s;
+    border-radius: 15px;
+
+
+}
+.btn:hover {
+    background-color:#50fcfe;
+    color: black;
+}
+select {
+    font-family: Poppins;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid ;
+    width: 200px;
+    border-radius: 15px;
+}
+.mydxdyfyuymbfjfbcv{
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 700px;
+    height:1000px;
+    border-radius: 15px;
+    background-color:whitesmoke;
+    text-align: center;
+align-items: center;
+margin: 35px auto;
+}
+#table {
+    font-family: Poppins;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 5px solid ;
+    width: 200px;
+    border-radius: 15px;                        
+margin: 20px;
+}
+#tabletop {
+    font-family: Poppins;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 5px solid ;
+    border-radius: 15px;
+    height: 300px;
+    width: 400px;
+}
+</style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables</title>
+</head>
+
+<body>
+<form action="tables.php" method="post" class="mydxdyfyuymbfjfbcv">
+    <h1 style="font-family: Pacifico; text-align: center;">Job form</h1>
+    <p style="font-family: poppins; font-size: 20px;" >Enter your details</label>
+    <br>
+    <br>    
+<div style="display: flex;">
+    <input type="text" name="name" placeholder="Enter your name"  style="font-family: Poppins; font-size: 20px; padding:10px;margin: 20px; border-radius: 15px; border: 5px solid ;">
+    <br>
+    <br>
+
+    <input type="password" name="password" placeholder="password here"  style="font-family: Poppins; font-size: 20px; padding: 10px;margin: 20px; border-radius: 15px; border: 5px solid ;">
+       <br>
+    <br></div>
+<div style="display: flex;">
+    <input type="email" name="email" placeholder="Enter your email"  style="font-family: Poppins; font-size: 20px; padding: 10px; border-radius: 15px;margin: 20px; border: 5px solid ;">
+    <br>
+    <br>
+    <input type="password" name="phone" placeholder="Enter your phone number"  style="font-family: Poppins; font-size: 20px; margin: 20px; border-radius: 15px; border: 5px solid; margin: 20px;">
+    <br>
+    <br></div>
+    <div style="display: flex;">
+    <input type="date" name="password" style="font-family: Poppins; font-size: 20px; padding: 10px; border-radius: 15px; border: 5px solid ;margin: 20px;">
+    <br>
+    <br>
+
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<select name="table" id="table">
+        <option value="Select">Select your gender</option>  
+        <option value="Femlae">Female</option>
+        <option value="Male">Male</option>
+
+    </select>
+
+</div>
+    <br>
+    <br>
+    <h1 style="font-family:Poppins; text-align: center;">tell us more about yourself</h1>
+            <textarea name="address" id="tabletop"></textarea>
+<br>
+    <br>
+
+    <input type="submit" value="Submit" class="btn">
+    </div>
+</body>
+</html>

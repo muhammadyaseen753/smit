@@ -1,0 +1,253 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Pacifico&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.hero{
+    box-sizing: border-box;
+    height: 100%;
+    width: 100%;
+position: absolute;
+    display: flex;
+    justify-content: center;
+    left: 0;
+    top: 0;
+    align-items: center;
+    color: white;
+    text-align: center;
+    z-index: -1;
+    
+}
+.food-name{
+    font-family: 'Pacifico', cursive;
+    font-weight: 400;
+    font-size: 50px;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+    text-shadow: 0 0 100px rgba(0, 0, 0, 0.534);
+    border-radius: 10px;
+    height: 500px;
+    width: 400px;
+    background-color: #2685dc;    
+    display: inline;
+    
+}
+
+.hero-text{
+    font-family: 'DM Serif Text', serif;
+    font-weight: 400;
+    font-size: 150px;
+   padding-top: 200px !important;
+  padding-bottom: 0px !important; 
+    color: white;
+    text-align: center;
+ text-shadow: 0 0 100px rgba(0, 0, 0, 0.534);
+            color: white;
+        text-align: center;
+}
+.hero-subtext{
+    font-family: 'DM Serif Text', serif;
+    font-weight: 400;
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    padding: 0;
+    text-shadow:  0 100px rgba(0, 0, 0, 0.534);
+}
+
+.food-description{
+    font-family: poppins;
+   
+    color: white;
+    padding-top: 20px;
+    font-size: 20px;
+    width: 400px;
+    margin-left: 500px;
+    text-shadow: 0 0 100px rgba(0, 0, 0, 0.534);
+}
+/* This is invalid CSS */
+
+body{background-color: black;}
+
+.hero-subtext{
+    font-family: 'DM Serif Text', serif;
+    font-weight: 400;
+    font-size: 20px;
+    color: white;
+    text-align: center;
+    text-shadow:  0 100px rgba(0, 0, 0, 0.534);
+
+
+}
+.content{
+    font-family: poppins;
+    text-align: center;
+    color: white;
+}
+.mazar-e-quaid{
+
+    color: white;
+    font-family: poppins;
+    padding-top: 20px;
+    background-image:linear-gradient(180deg,rgba(38, 133, 220, 0) 12%, rgba(51, 51, 51, 1) 86%),url("https://th.bing.com/th/id/R.18c0d94f4cba4669fb6b605b8c96eab4?rik=JdmOfyHRApC0Rw&riu=http%3a%2f%2f4.bp.blogspot.com%2f-PwV-dMhYX1Q%2fTbE4HbD8HnI%2fAAAAAAAAABA%2fxDiXxr6LHUE%2fs1600%2fMazar%2be%2bQuaid.jpg&ehk=0xDzPom%2bBx2hq%2fPFXRliwvZbRBeQYKSKZCNm2AOlgr0%3d&risl=&pid=ImgRaw&r=0");
+    width: 100%;
+    height: 100vh;
+
+
+}
+.mohatta-palace{
+
+    color: white;
+    font-family: poppins;
+    padding-top: 20px !important;
+    background-image:linear-gradient(180deg,rgba(38, 133, 220, 0) 12%, rgba(51, 51, 51, 1) 86%),url(https://lh3.googleusercontent.com/p/AF1QipP9ZnauWLM-pIJQ0jRdubu9Ogxz04Bo7vlnCCiX=w270-h312-n-k-no);
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    border: border-box;
+
+  
+}
+.sea-view{
+
+    color: white;
+    font-family: poppins;
+    padding-top: 20px;
+    background-image:linear-gradient(180deg,rgba(38, 133, 220, 0) 12%, rgba(51, 51, 51, 1) 86%),url("https://www.travelertrails.com/wp-content/uploads/2022/11/Seaview-Karachi-4.jpg");
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+        border: border-box;
+
+}
+.mkkmkk{
+    position: absolute;
+left: 0;
+    width: 100%;
+    height: 101vh;
+    z-index: 1;
+    background-image: url(karachi-skyline-with-gray-landmarks-blue-sky-and-copy-space-vector-G911JA\ \(4\).jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+
+}
+.jjjvuit-vbhioubgh{
+    position: static;
+    width: 400px;
+    height: 200px;
+    color: white;
+    background-color: rgba(255, 255, 0, 0.521);
+    color: white;
+    font-family: poppins;
+  margin-left: 500px;
+  margin-top: 300px;
+  text-align: center;
+  transition: 0.3s;
+      border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+.jjjvuit-vbhioubgh:hover{
+    background-color: rgb(255, 208, 0);
+    color: black;
+    cursor: pointer;
+
+}
+.footer{
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    width: 100%;
+    height:160vh;
+    background: linear-gradient(0deg,rgba(38, 133, 220, 1) 13%,#2a2b2e 86%);
+    color: white;
+    
+    font-family: poppins;
+  margin: 0;
+
+
+
+}
+.linglang {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -150px;
+  width: 100%;
+  height: 150px;
+  background: #2a2b2e;
+  clip-path: path("M0,100 C300,200 600,0 900,100 C1200,200 1500,0 1800,100 L1800,600 L0,600 Z");
+}
+.djdjdjd{
+    
+    position: absolute;
+    left: 0;
+    right: 0;
+
+    width: 100%;
+    height: 100%;
+    background-image: url("https://image.shutterstock.com/image-photo/-260nw-2368065477.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.food-item {
+  position: relative;
+  width: 400px;
+  height: 490px;
+  margin: 20px;
+  background-color: #2685dc;
+  color: white;
+  font-family: poppins;
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  overflow-wrap: hidden;
+  display: inline-flex; 
+  flex-direction: column; 
+  align-items: center; 
+  min-width: 400px; 
+  max-width: 400px; 
+  margin: 10px; 
+  box-sizing: border-box; 
+  overflow: hidden;  
+  border-radius: 16px
+
+}
+
+
+.sjs {
+  padding: 10px 20px;
+background: linear-gradient(85deg,rgba(39, 196, 44, 1) 0%, rgba(167, 189, 77, 1) 100%);
+  color: white;
+  height: 75px;
+  width: 150px;
+  cursor: pointer;
+  position: absolute;
+  top: 80%;
+  left: 575px;
+  font-family: poppins;
+  border:transparent;
+  border-radius: 25px;
+}.sjs2 {
+  padding: 10px 20px;
+background: linear-gradient(85deg,rgba(39, 196, 44, 1) 0%, rgba(167, 189, 77, 1) 100%);
+  color: white;
+  height: 75px;
+  width: 150px;
+  cursor: pointer;
+  position: absolute;
+  top: 80%;
+  left: 325px;
+  font-family: poppins;
+  border:transparent;
+  border-radius: 25px;
+}
