@@ -1,0 +1,9 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 46" width="41" height="46">
+	<title>New Project</title>
+	<defs>
+		<image  width="41" height="46" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAAuCAMAAACCu8B8AAAAAXNSR0IB2cksfwAAAnlQTFRF////9ejf3N/k7PX7/f7///fr3dLIxNLk+fr95sWqoKKns8HM0+Dt+Pv9///9797Ow7mtopqTl7PX8/f88s6wm5ONiYqMlKS0xdPi8vn8/v////745tXFtKWYkIyKiYmLocLo9Pn+/+vNrpyTjYqJiYmJjJmpu87g8fj7///65tPArp6SjYuJiY+jxOP0+f3////w1rahlY6Ki5eowNTo9vr98t7JsZ+Sk6rM5vT6/f//9uHEq5ySjIqJkJ+zzd/z+Pz//OrXvqmZj4yKiYydt9nr9vv+//7v2r6omJCMmazL3fD4+/////7r17qllo+LmrHP4vP6/OvZvamZkIyJiYyZrs3i8fj9897AqJmQjImJi5qvzeDx+fz/7dvEr56SjoqJj5+50t7h3tnSzMjGwsLBwMDAwcLEx8zS3OXdxq6ek42KiZCiudDh//704s+7qZqRiYuToaqoop6Yko+MioqJioyNkJSZoaiil5GOi4mJiY6br8TY6vb6//ru3s66qJqRrsLT5PL5/P7///rfwamakouJiY+nxeTv9v7/9eXJsZ+UiYuVpcLa7fX7///z2byompCLjJi10enx+f////favaiakIqJiYqbt9fp8vv//+3Ns6KWjYmJiYmUr8/m7/n//+7OtKOXr9Dl7vn///fcwKuciY6jwN3q9P3////04savoJSMkqbE2+r1/P//++zbx7KhlY+LwdTm9Pn9///78eXZyLanmpONiomJk5+uvs/f7vb6///+9evi2dDHv7SrpJyVkY+LiYqLjI+SmaGsuMTM1uDp8vf7//359e3m4dvW1NLQ0NDP0NDQ0dLS1NbY3eHo7/b6axd5BAAAAWVJREFUeJzt1D8sQ0EcwPHfd6iwdGERg8QmFpYuLCZLDe1QBmnEwIJBB+lQETE0BhYGkRDB4M9QwdKkiUUTMVlMEmIoBguRaBnc66O9e70mbBK94b38fvd5+f3uvbuH/HRQk7+QqPFROe1T6TdTNjj0xeP8TpInUzYVk+R02OLmbkzZ5mafNdqu4nw9XJqy06mtql2UZYDXvDRC1pTSDQ/SDKffiV64k1ZIe9YufXAthQ44duN+uJJCF49Zr5Sw05FqYtcNB51OArAlFVKicCY9lEZa1Tm4F4ucVJUJOiYVcq77EchkbVJmYFuLI3WQEKuUedgoRyMwLVXkAqtaPAZTVeQSLOsPTsC4Xa7Aoi5jMGqXa5DUZRyG7XKTd1P6GLLLHW43dDkHA3a5B3FdJiFkl5KCWDnyzxKUKvLE+YhfL6ag1hfNVZOSKW6No9R68R42zor3FJ+XttJhwpz5G/+Qmvxf8hOMbkcvB/7dbQAAAABJRU5ErkJggg=="/>
+	</defs>
+	<style>
+	</style>
+	<use id="Background" href="#img1" x="0" y="0"/>
+</svg>
